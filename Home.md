@@ -1,25 +1,32 @@
-## Intro
-Custom Craft is the crafting system for my many data packs. With this system, you can craft custom items with NBT tags. I make this system because Mojang had changed the mechanism of the smithing table in 1.20. Another reason is that the recipe for custom items achieved by the vanilla crafting table may cause the custom item respawning bug when some data packs or command blocks keep unlocking all recipes.  
-The system is a game mechanism that is very easy to learn, I add two custom crafting blocks, Working Table and Scribing Table. Working Table has a similar mechanism to Crafting Table, and Scribing Table has a similar mechanism to Smithing Table in 1.19.  
-![](https://github.com/paul90317/custom-craft/releases/download/1.20.1/custom_crafting_blocks.png)  
-## How to install
-If you play with the data packs which need the custom crafting blocks to complete the custom recipe, this system will automatically be installed, which means the code is embedded into the following data packs.  
-* [upgradable backpack](https://modrinth.com/datapack/upgradable-backpack)
-* [enderite upgrade](https://modrinth.com/datapack/enderite-upgrade)
-* [diamond upgrade](https://modrinth.com/datapack/diamond-upgrade)
-* [disenchanting book](https://modrinth.com/datapack/disenchanting-book)
+# Custom Craft: Craft Your Way to Uniqueness
 
-## How to spawn custom crafting blocks
-To spawn a working table, drop a stone pickaxe onto a crafting table block, the block will become a working table.  
-<img src="https://github.com/paul90317/custom-craft/releases/download/1.20.1/working_table.gif" width="700" />  
-To spawn a scribing table, drop a book and Quill onto a bookshelf block, the block will turn into a scribing table.  
-<img src="https://github.com/paul90317/custom-craft/releases/download/1.20.1/scribing_table.gif" width="700" />  
-## How to operate the GUI of custom crafting blocks
-I will take the Diamond Upgrade data pack for example.  
+![Custom Crafting Blocks](https://github.com/paul90317/custom-craft/releases/download/1.20.1/custom_crafting_blocks.png)
 
-For Working Table, prepare all the ingredients and click the ***"Craft!"***, the recipe will be complete.  
-<img src="https://github.com/paul90317/custom-craft/releases/download/1.20.1/diamond_ingot.gif" width="700" />  
-For Scribing Table, prepare all the ingredients and click the **"Scribing !"**, the recipe will be complete.  
-<img src="https://github.com/paul90317/custom-craft/releases/download/1.20.1/diamond_upgrade.gif" width="700" />  
+**Introduction:**
+Custom Craft is the crafting system at the heart of my data packs. It empowers you to create custom items with NBT tags. I developed this system for several reasons. Mojang's changes to the smithing table in Minecraft 1.20 inspired its creation. Additionally, it addresses issues like the custom item respawning bug, which can occur when certain data packs or command blocks unlock all recipes.
 
+**User-Friendly Mechanism:**
+Custom Craft is designed to be easy to grasp. It introduces two custom crafting blocks: the Working Table and the Scribing Table. The Working Table operates similarly to the Crafting Table, while the Scribing Table resembles the Smithing Table from Minecraft 1.19.
 
+## How to Install:
+If you're using data packs that require the custom crafting blocks to complete custom recipes, this system will be automatically installed. It's seamlessly integrated into the following data packs:
+- [Upgradable Backpack](https://modrinth.com/datapack/upgradable-backpack)
+- [Enderite Upgrade](https://modrinth.com/datapack/enderite-upgrade)
+- [Diamond Upgrade](https://modrinth.com/datapack/diamond-upgrade)
+- [Disenchanting Book](https://modrinth.com/datapack/disenchanting-book)
+
+## How to Spawn Custom Crafting Blocks:
+- To create a Working Table, simply drop a stone pickaxe onto a Crafting Table block. The block will transform into a Working Table.
+  ![Working Table GIF](https://github.com/paul90317/custom-craft/releases/download/1.20.1/working_table.gif)
+
+- To summon a Scribing Table, drop a book and quill onto a bookshelf block. The block will morph into a Scribing Table.
+  ![Scribing Table GIF](https://github.com/paul90317/custom-craft/releases/download/1.20.1/scribing_table.gif)
+
+## Operating the GUI of Custom Crafting Blocks:
+Let's take the Diamond Upgrade data pack as an example.
+
+- **Working Table:** Prepare all the required ingredients, then click ***"Craft!"*** to complete the recipe.
+  ![Working Table GIF](https://github.com/paul90317/custom-craft/releases/download/1.20.1/diamond_ingot.gif)
+
+- **Scribing Table:** Ready all the necessary components and click **"Scribing!"** to complete the recipe.
+  ![Scribing Table GIF](https://github.com/paul90317/custom-craft/releases/download/1.20.1/diamond_upgrade.gif)
